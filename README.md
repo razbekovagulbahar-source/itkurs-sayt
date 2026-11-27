@@ -70,8 +70,8 @@ Agar kanal username'i o'zgarsa, `TELEGRAM_CHAT_ID` ni yangisiga o'rnating. Kanal
 
 GitHub repo: https://github.com/razbekovagulbahar-source/itkurs-sayt
 
-GitHub, Render va `itkurs.uz` domenini ulash bo'yicha to'liq ko'rsatma: `DEPLOY.md`.
-`render.yaml` fayli Render xizmatini avtomatik sozlaydi.
+Sayt allaqachon ishga tushirilgan: **https://itkurs-sayt.onrender.com**
+GitHub, Render va `itkurs.uz` domenining hozirgi holati va qolgan qadamlar: `DEPLOY.md`.
 
 `sayt` papkasini Render, Railway, Fly.io yoki oddiy VPS ga yuklab, `npm start` ni ishga
 tushiring va `TELEGRAM_BOT_TOKEN` ni hosting boshqaruv panelidagi environment variable sifatida

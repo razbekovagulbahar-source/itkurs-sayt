@@ -1,92 +1,76 @@
-# Joylashtirish: GitHub → Render → itkurs.uz
+# Joylashtirish holati: GitHub → Render → itkurs.uz
 
-Tanlanganlar: repo `itkurs-sayt` (public), hosting **Render**, domen **itkurs.uz** (hali olinmagan).
+## Bajarilgan ishlar ✅
 
-Repo allaqachon yaratildi va kod yuklandi:
-**https://github.com/razbekovagulbahar-source/itkurs-sayt**
-
----
-
-## 1. GitHub'ga yuklash (Git o'rnatilgach)
-
-```powershell
-cd "C:\Users\Qiyas\Documents\Проект по умолчанию\sayt"
-git init
-git add .
-git commit -m "IT kursi sayti: arizalar Telegramga, logotip va fon"
-git remote add origin "https://github.com/razbekovagulbahar-source/itkurs-sayt.git"
-git branch -M main
-git push -u origin main
-```
-
-GitHub'da repo yaratayotganda `README`, `.gitignore` qo'shishni belgilamang — ular tayyor.
-`render.yaml` ham repoga kiradi.
+| Bosqich | Holat |
+|---|---|
+| Git for Windows 2.56.1 | O'rnatildi, PATH ga qo'shildi |
+| GitHub repo | https://github.com/razbekovagulbahar-source/itkurs-sayt (public) |
+| Kod | `main` branch'ga commit qilinib push qilindi |
+| Render hisobi | GitHub orqali yaratildi va tasdiqlandi |
+| Web Service | `itkurs-sayt` — Node 22, Frankfurt (EU Central), Free plan |
+| Build / Start | `npm install` / `npm start` |
+| Deploy | Muvaffaqiyatli — **https://itkurs-sayt.onrender.com** |
+| Domenlar | `itkurs.uz` va `www.itkurs.uz` Render'ga qo'shildi (DNS tasdiqi kutilmoqda) |
+| Environment | `NODE_VERSION=22`, `TELEGRAM_CHAT_ID=@ITkurs2`, `TELEGRAM_BOT_TOKEN` — bo'sh (to'ldirish kerak) |
 
 ---
 
-## 2. .uz domenini olish
+## Qolgan 2 qadam
 
-Domenni **UZNIC akkreditatsiyalangan registrator** orqali oling. Misollar:
-`ahost.uz`, `registrars.uz` saytidagi registratorlar ro'yxati, `airnet.uz` va boshqalar.
+### 1. Telegram bot tokenini qo'yish (arizalar ishlashi uchun shart)
 
-- `itkurs.uz` nomining bo'shligini tekshiring.
-- Pasport (yoki tashkilot ma'lumotlari) va to'lov talab qilinadi.
-- 2026-yilda .uz ro'yxatga olish narxi registratorga qarab taxminan **27 000 so'm/yildan** boshlanadi.
-- Registrator sizdan DNS serverlarini so'rashi mumkin. Ularni keyinroq Render ko'rsatmasi bo'yicha kiriting yoki domen DNS'ini Cloudflare'ga o'tkazing (bepul).
+1. https://dashboard.render.com → `itkurs-sayt` → **Environment**.
+2. `TELEGRAM_BOT_TOKEN` qatoridagi qiymatni @BotFather bergan token bilan to'ldiring → **Save Changes**.
+   (Xizmat avtomatik qayta deploy qilinadi.)
+3. Botni `ITkurs2` kanaliga qo'shib, **admin** qilib, xabar yuborish huquqini bering.
 
----
+Token hozircha bo'sh. Shuning uchun sayt ochiladi, lekin forma yuborilganda xatolik chiqadi:
+`TELEGRAM_BOT_TOKEN o'rnatilmagan...`. Token qo'yilgach arizalar kanalga keladi.
 
-## 3. Render'da xizmat yaratish
+Agar tokenni menga yuborsangiz, uni Render dashboard'ga o'zim qo'yib beraman (kodga yozmayman).
 
-1. https://dashboard.render.com → **New +** → **Web Service**.
-2. GitHub repositoriyangizni ulang → `itkurs-sayt` ni tanlang.
-3. Sozlamalar:
-   - **Name:** `itkurs-sayt`
-   - **Region:** sizga yaqini (masalan, Frankfurt/Europe yoki Singapore/Asia)
-   - **Branch:** `main`
-   - **Runtime:** Node (render.yaml avtomatik to'ldiradi)
-   - **Build Command:** `npm install`
-   - **Start Command:** `npm start`
-   - **Plan:** Free (Hobby)
-4. **Environment Variables** bo'limiga qo'shing:
-   - `TELEGRAM_BOT_TOKEN` = @BotFather bergan token (**hech qaerda yozmang, faqat shu yerga**)
-   - `TELEGRAM_CHAT_ID` = `@ITkurs2` (render.yaml da bor, lekin tekshirib qo'ying)
-5. **Create Web Service** bosing. Ko'p o'tmay `https://itkurs-sayt.onrender.com` ishga tushadi.
+### 2. `itkurs.uz` domenini olish va DNS sozlash
 
-Tekshirish: sayt ochiladi, ariza yuborsangiz kanalga xabar keladi.
+Domen hali sotib olinmagan. **UZNIC akkreditatsiyalangan registrator** orqali oling:
+`ahost.uz`, `registrars.uz` ro'yxatidagilar, `airnet.uz` va boshqalar.
+Pasport/tashkilot ma'lumotlari va to'lov talab qilinadi (taxminan 27 000 so'm/yildan boshlanadi).
 
-Eslatma: Free planda server uzoq vaqt ishlatilmasa uxlab qoladi; birinchi so'rov 30–60 s kutishi mumkin.
+Domen olgach, DNS provayderingizda (registrator yoki Cloudflare) **Render ko'rsatgan aniq yozuvlarni** qo'ying:
 
----
-
-## 4. Domenni Render'ga ulash
-
-1. Render Dashboard → `itkurs-sayt` → **Settings** → **Custom Domains**.
-2. **+ Add Custom Domain** → `itkurs.uz` ni kiriting → **Save**.
-   (Render avtomatik ravishda `www.itkurs.uz` ni ham qo'shib, birini ikkinchisiga yo'naltiradi.)
-3. Render sizga yozuvlarni ko'rsatadi. DNS provayderingizda (registrator yoki Cloudflare) quyidagilarni qo'ying:
-
-| Turkdosh nomi | Turi | Qiymat |
+| Hostname | Turi | Qiymat |
 |---|---|---|
-| `itkurs.uz` (root) | `A` | `216.24.57.1` |
+| `@` (root, `itkurs.uz`) | `CNAME` | `itkurs-sayt.onrender.com` |
 | `www` | `CNAME` | `itkurs-sayt.onrender.com` |
 
-Agar DNS provayderingiz `ALIAS`/`ANAME` yoki CNAME flattening ni qo'llab-quvvatlasa, root uchun
-`itkurs-sayt.onrender.com` ga `ALIAS`/`ANAME` ham ishlaydi. **Cloudflare** ishlatayotgan bo'lsangiz,
-root uchun ham `CNAME` qo'ying (Render shuni talab qiladi).
+> Eslatma: Render dashboard'ning o'zi shu ikki CNAME yozuvini ko'rsatadi (eski `A 216.24.57.1` ko'rsatmasi o'rniga).
+> Cloudflare ishlatsangiz CNAME avtomatik flatten qilinadi. `AAAA` yozuvlarini o'chiring.
+> Eski parking/yo'naltirish qoidalarini ham olib tashlang.
 
-4. `AAAA` yozuvlarini o'chiring. Eski "parking" yoki domen yo'naltirish qoidalarini ham o'chiring.
-5. DNS tarqalgach (bir necha daqiqa), Render'ga qaytib **Verify** bosing.
-6. Render TLS sertifikatini avtomatik oladi va HTTP ni HTTPS'ga yo'naltiradi.
+Keyin:
+1. Render → `itkurs-sayt` → **Settings** → **Custom Domains**.
+2. `itkurs.uz` va `www.itkurs.uz` yonidagi **Verify** tugmasini bosing.
+3. Render TLS sertifikatini avtomatik oladi va HTTP → HTTPS qiladi.
 
-Endi sayt **https://itkurs.uz** manzilida ishlaydi.
+Natija:
+- **https://itkurs.uz** — asosiy manzil
+- **https://www.itkurs.uz** → `itkurs.uz` ga yo'naltiriladi
+- **https://itkurs-sayt.onrender.com** — ham ishlayveradi
+
+DNS tarqalishi bir necha daqiqadan 24 soatgacha cho'zilishi mumkin.
 
 ---
 
-## 5. Muhim eslatmalar
+## Qo'shimcha
 
-- GitHub Pages faqat statik fayllar uchun; ariza formasi `server.js` talab qilgani uchun Render kerak.
+- Free planda server 15 daqiqa ishlatilmasa uxlab qoladi; birinchi so'rov 30–60 s kutishi normal.
+- Xatolik bo'lsa: Render → `itkurs-sayt` → **Logs**.
+- Kodni o'zgartirib push qilsangiz, Render avtomatik qayta deploy qiladi:
+  ```powershell
+  cd "C:\Users\Qiyas\Documents\Проект по умолчанию\sayt"
+  git add .
+  git commit -m "O'zgartirish tavsifi"
+  git push
+  ```
+- GitHub Pages faqat statik fayllar uchun; forma `/api/ariza` va `server.js` talab qilgani uchun Render kerak.
 - Bot tokeni kodda yo'q — faqat Render Environment Variable sifatida. `.gitignore` `.env` ni istisno qiladi.
-- Xatolik yuz bersa: Render **Logs** bo'limiga qarang. Eng ko'p uchraydigan sabab — token noto'g'ri yoki bot kanalga admin qilinmagan.
-- Botni `ITkurs2` kanaliga qo'shib, xabar yuborish huquqini berganingizni tasdiqlang.
-- Domenda biron o'zgartirish kiritgandan keyin Render'da **Verify** ni qayta bosing.
