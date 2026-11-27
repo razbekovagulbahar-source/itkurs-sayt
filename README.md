@@ -68,6 +68,8 @@ Agar kanal username'i o'zgarsa, `TELEGRAM_CHAT_ID` ni yangisiga o'rnating. Kanal
 
 ## 5. Internetga joylashtirish
 
+GitHub repo: https://github.com/razbekovagulbahar-source/itkurs-sayt
+
 GitHub, Render va `itkurs.uz` domenini ulash bo'yicha to'liq ko'rsatma: `DEPLOY.md`.
 `render.yaml` fayli Render xizmatini avtomatik sozlaydi.
 

@@ -2,6 +2,9 @@
 
 Tanlanganlar: repo `itkurs-sayt` (public), hosting **Render**, domen **itkurs.uz** (hali olinmagan).
 
+Repo allaqachon yaratildi va kod yuklandi:
+**https://github.com/razbekovagulbahar-source/itkurs-sayt**
+
 ---
 
 ## 1. GitHub'ga yuklash (Git o'rnatilgach)
@@ -11,7 +14,7 @@ cd "C:\Users\Qiyas\Documents\Проект по умолчанию\sayt"
 git init
 git add .
 git commit -m "IT kursi sayti: arizalar Telegramga, logotip va fon"
-git remote add origin "https://github.com/<USERNAME>/itkurs-sayt.git"
+git remote add origin "https://github.com/razbekovagulbahar-source/itkurs-sayt.git"
 git branch -M main
 git push -u origin main
 ```
