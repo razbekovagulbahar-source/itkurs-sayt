@@ -12,25 +12,18 @@
 | Build / Start | `npm install` / `npm start` |
 | Deploy | Muvaffaqiyatli — **https://itkurs-sayt.onrender.com** |
 | Domenlar | `itkurs.uz` va `www.itkurs.uz` Render'ga qo'shildi (DNS tasdiqi kutilmoqda) |
-| Environment | `NODE_VERSION=22`, `TELEGRAM_CHAT_ID=@ITkurs2`, `TELEGRAM_BOT_TOKEN` — bo'sh (to'ldirish kerak) |
+| Environment | `NODE_VERSION=22`, `TELEGRAM_CHAT_ID=@ITkurs2`, `TELEGRAM_BOT_TOKEN` — Render'da qo'yildi, qayta deploy qilindi |
+| Telegram | Bot `@ITkurs22_bot` kanalga admin qilib qo'shildi; test ariza kanalga keldi |
 
 ---
 
-## Qolgan 2 qadam
+## Bot tayyor ✅
 
-### 1. Telegram bot tokenini qo'yish (arizalar ishlashi uchun shart)
+- Bot: `@ITkurs22_bot`; token faqat Render Environment'da (kodda/GitHub'da yo'q).
+- Bot `@ITkurs2` kanaliga admin sifatida qo'shildi, **Публикация сообщений** huquqi berildi.
+- Sinov: `POST /api/ariza` → `200 OK`, xabar `IT kurs` kanalida ko'rinadi.
 
-1. https://dashboard.render.com → `itkurs-sayt` → **Environment**.
-2. `TELEGRAM_BOT_TOKEN` qatoridagi qiymatni @BotFather bergan token bilan to'ldiring → **Save Changes**.
-   (Xizmat avtomatik qayta deploy qilinadi.)
-3. Botni `ITkurs2` kanaliga qo'shib, **admin** qilib, xabar yuborish huquqini bering.
-
-Token hozircha bo'sh. Shuning uchun sayt ochiladi, lekin forma yuborilganda xatolik chiqadi:
-`TELEGRAM_BOT_TOKEN o'rnatilmagan...`. Token qo'yilgach arizalar kanalga keladi.
-
-Agar tokenni menga yuborsangiz, uni Render dashboard'ga o'zim qo'yib beraman (kodga yozmayman).
-
-### 2. `itkurs.uz` domenini olish va DNS sozlash
+## Qolgan yagona qadam: `itkurs.uz` domenini olish va DNS sozlash
 
 Domen hali sotib olinmagan. **UZNIC akkreditatsiyalangan registrator** orqali oling:
 `ahost.uz`, `registrars.uz` ro'yxatidagilar, `airnet.uz` va boshqalar.
