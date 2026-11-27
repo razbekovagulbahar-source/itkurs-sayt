@@ -1,0 +1,9 @@
+{
+  "name": "itkurs-sayt",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Maktab o'quvchilari uchun IT kursi sayti (Shanazarov Qiyas bilan)",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

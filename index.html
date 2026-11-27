@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Maktab o'quvchilari uchun kompyuter va IT bo'yicha tayyorlash kursi — Shanazarov Qiyas bilan: ofis dasturlari, dasturlash tillari va sun'iy intellekt. Zamonaviy kompyuter xonalari va barcha qulayliklar.">
+  <title>Kompyuter va IT bo'yicha tayyorlash kursi — Shanazarov Qiyas bilan</title>
+  <link rel="icon" href="img/logo-it-160.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="header" id="bosh-sahifa">
+    <div class="container header__inner">
+      <a class="logo" href="#bosh-sahifa" aria-label="Bosh sahifaga qaytish">
+        <img class="logo__img" src="img/logo-it-160.jpg" alt="">
+        <span class="logo__text">IT<span>Kurs</span></span>
+      </a>
+
+      <nav class="nav" id="asosiy-menu" aria-label="Asosiy menyu">
+        <a href="#bosh-sahifa">Bosh sahifa</a>
+        <a href="#kurs-haqida">Kurs haqida</a>
+        <a href="#dars-dasturi">Dars dasturi</a>
+        <a href="#qulayliklar">Qulayliklar</a>
+        <a href="#aloqa">Aloqa</a>
+      </nav>
+
+      <a class="btn btn--small header__cta" href="#aloqa">Kursga yozilish</a>
+
+      <button class="menu-btn" id="menu-btn" type="button" aria-label="Menyuni ochish" aria-expanded="false" aria-controls="asosiy-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+      <div class="hero__glow hero__glow--1" aria-hidden="true"></div>
+      <div class="hero__glow hero__glow--2" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <span class="eyebrow">
+            <span class="eyebrow__dot" aria-hidden="true"></span>
+            Maktab o'quvchilari uchun tayyorlash kursi
+          </span>
+
+          <h1>Kompyuter va <span class="grad">IT bo'yicha</span> tayyorlash kursi</h1>
+          <p class="hero__teacher"><span aria-hidden="true">👨‍🏫</span> Shanazarov Qiyas bilan</p>
+
+          <p class="hero__lead">
+            Ofis dasturlaridan boshlab dasturlash tillari va sun'iy intellektgacha —
+            barcha ko'nikmalar bosqichma-bosqich, amaliy darslar bilan o'rganiladi.
+            O'quvchilar uchun zamonaviy kompyuter xonalari va barcha qulayliklar yaratilgan.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn" href="#aloqa">Kursga yozilish <span aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost" href="#dars-dasturi">Dars dasturini ko'rish</a>
+          </div>
+
+          <ul class="hero__points" aria-label="Kurs afzalliklari">
+            <li><span aria-hidden="true">✓</span> Har bir o'quvchiga alohida kompyuter</li>
+            <li><span aria-hidden="true">✓</span> Barcha qulayliklar mavjud</li>
+            <li><span aria-hidden="true">✓</span> Nazariya + amaliyot</li>
+          </ul>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="mock">
+            <div class="mock__bar">
+              <span class="mock__dots"><i></i><i></i><i></i></span>
+              <span class="mock__title">Dars: Python ga kirish</span>
+            </div>
+            <div class="mock__body">
+              <div class="mock__side">
+                <span class="mock__file mock__file--active">▦ Bosh sahifa</span>
+                <span class="mock__file">▤ Ofis dasturlari</span>
+                <span class="mock__file">◈ Dasturlash</span>
+                <span class="mock__file">✦ Sun'iy intellekt</span>
+              </div>
+              <div class="mock__code">
+                <span><em>01</em> <b>print</b>(<i>"Assalomu alaykum!"</i>)</span>
+                <span><em>02</em> <b>for</b> kun <b>in</b> [1, 2, 3]:</span>
+                <span><em>03</em> &nbsp;&nbsp;<b>print</b>(<i>"Bugun dars bor"</i>)</span>
+                <span><em>04</em> <b>if</b> kun == 3:</span>
+                <span><em>05</em> &nbsp;&nbsp;<b>print</b>(<i>"Loyiha topshirish"</i>)</span>
+              </div>
+            </div>
+            <div class="mock__footer"><span class="mock__status"></span> Kompyuter xonasi · Internet ulangan</div>
+          </div>
+
+          <div class="float-card float-card--top"><span>📊</span> Word · Excel · PowerPoint</div>
+          <div class="float-card float-card--bottom"><span>🤖</span> Sun'iy intellekt darslari</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== QUICK FACTS ===================== -->
+    <div class="facts">
+      <div class="container facts__grid">
+        <div class="fact"><strong>3</strong><span>bosqichli o'quv dasturi</span></div>
+        <div class="fact"><strong>100%</strong><span>amaliy mashg'ulotlar</span></div>
+        <div class="fact"><strong>1:1</strong><span>o'quvchi va kompyuter</span></div>
+        <div class="fact"><strong>0</strong><span>qo'shimcha xarajat — barcha qulayliklar ichida</span></div>
+      </div>
+    </div>
+
+    <!-- ===================== KURS HAQIDA ===================== -->
+    <section class="section" id="kurs-haqida">
+      <div class="container about">
+        <div class="about__text reveal">
+          <span class="tag">Kurs haqida</span>
+          <h2>Kompyuter savodxonligidan IT mutaxassisligiga yo'l</h2>
+          <p>
+            Kursimiz maktab o'quvchilari uchun mo'ljallangan. Darslar zamonaviy kompyuter
+            xonalarida o'tkaziladi: har bir o'quvchi o'z ish joyi, kerakli dasturlar va
+            yuqori tezlikdagi internet bilan ta'minlanadi. Qulay muhit, yorug' xonalar va
+            barcha zarur qulayliklar o'quvchining diqqatini faqat o'qishga qaratishga yordam beradi.
+          </p>
+          <p>
+            O'quv dasturi oddiy kompyuter bilan ishlashdan boshlanadi. Keyin ofis dasturlari,
+            dasturlash tillari va sun'iy intellekt bilan ishlash bosqichma-bosqich o'rganiladi.
+            Har bir mavzu nazariya bilan birga mustahkamlanadi va kichik loyihalar bilan yakunlanadi.
+            Darslarni Shanazarov Qiyas olib boradi.
+          </p>
+
+          <div class="audience">
+            <h3>Kimlar uchun?</h3>
+            <ul>
+              <li><span aria-hidden="true">→</span> 5–11-sinf o'quvchilari</li>
+              <li><span aria-hidden="true">→</span> Kompyuterni endi o'rganishni boshlayotganlar</li>
+              <li><span aria-hidden="true">→</span> IT va dasturlashga qiziqadigan o'quvchilar</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="about__card reveal">
+          <div class="about__card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2.5" y="4" width="19" height="12" rx="2"></rect>
+              <path d="M8 20h8M12 16v4M7 8h5M7 12h9"></path>
+            </svg>
+          </div>
+          <h3>O'qish davrida nimalar bo'ladi?</h3>
+          <p>
+            O'quvchilar IT bo'yicha darslarda qatnashadilar: kompyuter va ofis dasturlari,
+            dasturlash tillari hamda sun'iy intellekt bo'yicha ko'nikmalarga ega bo'ladilar.
+          </p>
+          <div class="about__card-tags">
+            <span>Ofis dasturlari</span>
+            <span>Dasturlash tillari</span>
+            <span>Sun'iy intellekt</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== DARS DASTURI ===================== -->
+    <section class="section section--soft" id="dars-dasturi">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="tag">Dars dasturi</span>
+          <h2>Bosqichma-bosqich o'rganish dasturi</h2>
+          <p>Har bir bosqich oldingi bilimlarga tayanadi va amaliy mashg'ulotlar bilan mustahkamlanadi.</p>
+        </div>
+
+        <div class="cards">
+          <article class="course-card reveal">
+            <div class="course-card__top">
+              <span class="course-card__num">01</span>
+              <span class="course-card__icon" aria-hidden="true">📄</span>
+            </div>
+            <h3>Ofis dasturlari</h3>
+            <p>Kompyuter bilan ishlash asoslari va kundalik vazifalarni raqamlashtirish.</p>
+            <ul>
+              <li>Kompyuter savodxonligi va fayllar bilan ishlash</li>
+              <li>Word — hujjatlar yaratish va tahrirlash</li>
+              <li>Excel — jadvallar, formulalar va diagrammalar</li>
+              <li>PowerPoint — taqdimotlar tayyorlash</li>
+              <li>Internet va elektron pochta bilan ishlash</li>
+            </ul>
+          </article>
+
+          <article class="course-card reveal">
+            <div class="course-card__top">
+              <span class="course-card__num">02</span>
+              <span class="course-card__icon" aria-hidden="true">💻</span>
+            </div>
+            <h3>Dasturlash tillari</h3>
+            <p>Algoritmik fikrlash va kod yozish ko'nikmalarining boshlang'ich bosqichi.</p>
+            <ul>
+              <li>Algoritm va dastur tushunchasi</li>
+              <li>HTML va CSS — veb-sahifa yaratish</li>
+              <li>Python — o'zgaruvchilar, shart va tsikllar</li>
+              <li>JavaScript — oddiy interaktivlik</li>
+              <li>Kichik loyihalar va muammolarni yechish</li>
+            </ul>
+          </article>
+
+          <article class="course-card reveal">
+            <div class="course-card__top">
+              <span class="course-card__num">03</span>
+              <span class="course-card__icon" aria-hidden="true">🤖</span>
+            </div>
+            <h3>Sun'iy intellekt</h3>
+            <p>Zamonaviy AI vositalarini o'qish va kundalik loyihalarda qo'llash.</p>
+            <ul>
+              <li>Sun'iy intellekt haqida asosiy tushunchalar</li>
+              <li>AI yordamchilari bilan ishlash</li>
+              <li>To'g'ri so'rov (prompt) yozish qoidalari</li>
+              <li>Matn, tasvir va ma'lumotlar bilan AI yordamida ishlash</li>
+              <li>Yakuniy loyiha: o'z AI yordamchisini yaratish</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== QULAYLIKLAR ===================== -->
+    <section class="section section--dark" id="qulayliklar">
+      <div class="container">
+        <div class="section__head section__head--light reveal">
+          <span class="tag tag--light">Qulayliklar</span>
+          <h2>O'qish uchun barcha shart-sharoitlar mavjud</h2>
+          <p>Biz o'quvchilar uchun qulay, xavfsiz va zamonaviy ta'lim muhitini yaratdik.</p>
+        </div>
+
+        <div class="comfort">
+          <div class="comfort__item reveal">
+            <span class="comfort__icon" aria-hidden="true">🖥️</span>
+            <h3>Zamonaviy kompyuter xonalari</h3>
+            <p>Darslar jihozlangan kompyuter xonalarida o'tkaziladi. Har bir o'quvchi o'z ekrani bilan ishlaydi.</p>
+          </div>
+          <div class="comfort__item reveal">
+            <span class="comfort__icon" aria-hidden="true">⚡</span>
+            <h3>Yuqori tezlikdagi internet</h3>
+            <p>Onlayn materiallar, veb-servislar va AI vositalaridan uzluksiz foydalanish imkoniyati.</p>
+          </div>
+          <div class="comfort__item reveal">
+            <span class="comfort__icon" aria-hidden="true">🪑</span>
+            <h3>Qulay ish joylari</h3>
+            <p>Qulay stol va o'rindiqlar, yorug' xona, toza va tartibli muhit — diqqat faqat darsda.</p>
+          </div>
+          <div class="comfort__item reveal">
+            <span class="comfort__icon" aria-hidden="true">📚</span>
+            <h3>Kerakli dasturlar va materiallar</h3>
+            <p>Barcha dasturlar oldindan o'rnatilgan, o'quv materiallari va amaliy topshiriqlar taqdim etiladi.</p>
+          </div>
+          <div class="comfort__item reveal">
+            <span class="comfort__icon" aria-hidden="true">✋</span>
+            <h3>Doimiy yordam</h3>
+            <p>O'qituvchi har bir o'quvchining savoliga javob beradi va topshiriqlarni bajarishda yordam beradi.</p>
+          </div>
+          <div class="comfort__item reveal">
+            <span class="comfort__icon" aria-hidden="true">🎯</span>
+            <h3>Amaliyotga yo'naltirilgan darslar</h3>
+            <p>Har bir darsda real vazifalar bajariladi va o'quvchilar o'z natijalarini ko'radilar.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== QANDAY O'TADI ===================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="tag">Qanday o'tadi?</span>
+          <h2>Kursga qadamlar</h2>
+          <p>Yozilishdan boshlab yakuniy loyihagacha bo'lgan oddiy yo'l.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step reveal"><span>1</span><h3>Ariza topshirish</h3><p>Pastdagi shaklni to'ldiring yoki bog'laning.</p></li>
+          <li class="step reveal"><span>2</span><h3>Tanishish darsi</h3><p>O'quvchi bilan tanishib, bilim darajasi aniqlanadi.</p></li>
+          <li class="step reveal"><span>3</span><h3>Darslar va amaliyot</h3><p>Kompyuter xonasida nazariya va real topshiriqlar.</p></li>
+          <li class="step reveal"><span>4</span><h3>Yakuniy loyiha</h3><p>O'quvchilar o'z bilimlarini bitta loyihada namoyish etadilar.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== CTA ===================== -->
+    <section class="cta">
+      <div class="container cta__inner reveal">
+        <div>
+          <h2>Birinchi qadamni bugun tashlang</h2>
+          <p>O'quvchingiz zamonaviy kompyuter xonasida IT, dasturlash va sun'iy intellektni o'rganishga boshlasin.</p>
+        </div>
+        <a class="btn btn--light" href="#aloqa">Kursga yozilish <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <!-- ===================== ALOQA / ARIZA ===================== -->
+    <section class="section" id="aloqa">
+      <div class="container contact">
+        <div class="contact__info reveal">
+          <span class="tag">Aloqa</span>
+          <h2>Kursga yozilish uchun ariza</h2>
+          <p>Ma'lumotlaringizni qoldiring — biz siz bilan bog'lanib, darslar vaqtini va qolgan savollaringizni hal qilamiz.</p>
+
+          <div class="contact__list">
+            <div class="contact__row">
+              <span class="contact__row-icon" aria-hidden="true">📍</span>
+              <div><strong>Manzil</strong><p>O'quv markazi · Taxiatosh tuman 2-son texnikumi</p></div>
+            </div>
+            <div class="contact__row">
+              <span class="contact__row-icon" aria-hidden="true">🕒</span>
+              <div><strong>Dars vaqti</strong><p>14-00 dan 16-00 gacha</p></div>
+            </div>
+            <div class="contact__row">
+              <span class="contact__row-icon" aria-hidden="true">✉️</span>
+              <div><strong>Bog'lanish</strong><p><a href="https://t.me/ITkurs2" target="_blank" rel="noopener noreferrer">t.me/ITkurs2</a> · <a href="tel:+998918717170">+99891 8717170</a></p></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ESLATMA: haqiqiy yuborish uchun formani backend/CRM yoki mail xizmatiga ulang. -->
+        <form class="form reveal" id="ariza-form" novalidate>
+          <div class="form__row">
+            <label for="ism">O'quvchining ismi <span>*</span></label>
+            <input type="text" id="ism" name="ism" placeholder="Masalan: Alisher" required minlength="2">
+            <small class="form__error">Ismni kiriting.</small>
+          </div>
+          <div class="form__row">
+            <label for="telefon">Telefon raqami <span>*</span></label>
+            <input type="tel" id="telefon" name="telefon" placeholder="+998 90 123 45 67" required>
+            <small class="form__error">Telefon raqamini to'g'ri kiriting.</small>
+          </div>
+          <div class="form__row">
+            <label for="maktab">Maktab nomi <span>*</span></label>
+            <input type="text" id="maktab" name="maktab" placeholder="Masalan: 12-maktab" required minlength="2">
+            <small class="form__error">Maktab nomini kiriting.</small>
+          </div>
+          <div class="form__row">
+            <label for="sinf">Sinf <span>*</span></label>
+            <select id="sinf" name="sinf" required>
+              <option value="">Maktabda o'qiyotgan sinfingizni tanlang</option>
+              <option>5-sinf</option><option>6-sinf</option><option>7-sinf</option>
+              <option>8-sinf</option><option>9-sinf</option><option>10-sinf</option><option>11-sinf</option>
+            </select>
+            <small class="form__error">Sinfni tanlang.</small>
+          </div>
+          <div class="form__row">
+            <label for="izoh">Qo'shimcha xabar</label>
+            <textarea id="izoh" name="izoh" rows="3" placeholder="Savollaringiz bo'lsa, yozing..."></textarea>
+          </div>
+          <button class="btn btn--full" type="submit">Arizani yuborish <span aria-hidden="true">→</span></button>
+          <p class="form__note">* Majburiy maydonlar. Ariza IT kursi Telegram kanalga yuboriladi va faqat bog'lanish uchun ishlatiladi.</p>
+          <p class="form__success" id="form-success" role="status" hidden>✅ Arizangiz qabul qilindi va Telegram kanalga yuborildi! Tez orada siz bilan bog'lanamiz.</p>
+          <p class="form__error-message" id="form-error" role="alert" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <a class="logo logo--footer" href="#bosh-sahifa">
+          <img class="logo__img" src="img/logo-it-160.jpg" alt="">
+          <span class="logo__text">IT<span>Kurs</span></span>
+        </a>
+        <p class="footer__text">Maktab o'quvchilari uchun kompyuter va IT bo'yicha tayyorlash kursi — Shanazarov Qiyas bilan.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Pastki menyu">
+        <a href="#kurs-haqida">Kurs haqida</a>
+        <a href="#dars-dasturi">Dars dasturi</a>
+        <a href="#qulayliklar">Qulayliklar</a>
+        <a href="#aloqa">Aloqa</a>
+      </nav>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="yil">2026</span> ITKurs. Barcha huquqlar himoyalangan.</span>
+      <span>Kompyuter xonalari · Barcha qulayliklar · IT darslari</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

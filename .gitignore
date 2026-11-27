@@ -1,0 +1,10 @@
+# Maxfiy ma'lumotlar va mahalliy fayllar
+.env
+.env.*
+*.log
+node_modules/
+
+# Tizim fayllari
+.DS_Store
+Thumbs.db
+desktop.ini
